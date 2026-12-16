@@ -4,7 +4,7 @@ Python pipeline that downloads, cleans and analyses French electricity data from
 
 **Melaku ADHANA** - MSc Electrical Engineering for Smart Grids and Buildings, Grenoble INP - Ense3
 
-This is my corrected version of "Machine Learning Project 1 - Electricity Data Pipeline", a course project made by a team of two students in November 2025. The [original project](https://gricad-gitlab.univ-grenoble-alpes.fr/malhorta/ml_sp_malhotra_adhana) is on the university GitLab.
+This is my corrected version of "Machine Learning Project 1 - Electricity Data Pipeline", a course project made with Anmol Malhotra in November 2025. The [original project](https://gricad-gitlab.univ-grenoble-alpes.fr/malhorta/ml_sp_malhotra_adhana) is on the university GitLab.
 
 ## How it works
 
